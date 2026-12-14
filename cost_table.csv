@@ -1,0 +1,11 @@
+prompt,model,chars,tiktoken_estimate,gemini_count_tokens,api_input,api_output,api_thinking,cost_usd,cost_usd_per_1000_calls,cost_inr_per_1000_calls,latency_s
+1 one-liner,gemini-3.8-flash,10,3,4,4,9,0,0.000037,0.0367,3.31,4.02
+1 one-liner,gemini-3.5-flash-lite,10,3,4,4,2,0,0.000006,0.0062,0.56,0.51
+2 paragraph,gemini-3.8-flash,158,35,36,36,33,0,0.000151,0.1507,13.57,13.09
+2 paragraph,gemini-3.5-flash-lite,158,35,36,36,48,0,0.000131,0.1308,11.77,0.60
+3 ticket,gemini-3.8-flash,165,34,35,35,34,0,0.000154,0.1537,13.84,6.50
+3 ticket,gemini-3.5-flash-lite,165,34,35,35,26,0,0.000076,0.0755,6.80,0.75
+4 policy page,gemini-3.8-flash,5701,1168,1170,1170,18,0,0.000945,0.9450,85.05,6.84
+4 policy page,gemini-3.5-flash-lite,5701,1168,1170,1170,11,0,0.000378,0.3785,34.06,0.71
+5 email thread,gemini-3.8-flash,5317,1216,1286,1286,164,0,0.001579,1.5795,142.16,8.27
+5 email thread,gemini-3.5-flash-lite,5317,1216,1286,1286,136,0,0.000726,0.7258,65.32,1.27
